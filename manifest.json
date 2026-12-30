@@ -1,0 +1,12 @@
+{
+  "slug": "json-lens",
+  "title": "JSON Lens",
+  "stack": "Node",
+  "description": "Inspect JSON documents for structure, depth, type distribution and duplicate object keys without installing anything.",
+  "features": "- Walks nested objects and arrays with path tracking\n- Detects duplicate keys in the same object\n- Reports depth, key counts and value-type histogram\n- Strict CLI gate and offline workbench",
+  "usage": "Analyze a file or stdin (text or JSON):\n\n```bash\nnode cli.js sample.txt\nnode cli.js - --json < input.txt\nnode cli.js sample.txt --strict\n```\n\nExit code is `1` in `--strict` mode when a `high` severity finding is present, otherwise `0`.",
+  "cliHelp": "node cli.js <path|-> [--json] [--strict] [--max-lines N]",
+  "engineApi": "import { analyze, formatText, formatJson } from \"./src/core.js\";\n\nconst report = analyze(sampleText);\nconsole.log(formatText(report));\nconsole.log(formatJson(report));",
+  "inputPlaceholder": "Paste a JSON document here…",
+  "example": "{\"name\":\"demo\",\"ports\":[80,443],\"db\":{\"host\":\"localhost\",\"host\":\"127.0.0.1\"},\"debug\":true}\n"
+}
