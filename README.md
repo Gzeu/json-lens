@@ -68,3 +68,13 @@ npm test
 ## License
 
 MIT — see [LICENSE](LICENSE). Security policy: [SECURITY.md](SECURITY.md).
+
+---
+
+## Related local-first tools
+
+- [csv-profiler](https://github.com/Gzeu/csv-profiler)
+- [config-diff](https://github.com/Gzeu/config-diff)
+- [perchance-ai-prompt-library](https://github.com/Gzeu/perchance-ai-prompt-library)
+
+Built as part of the local-first, zero-dependency toolkit family: deterministic CLI + browser workbench, no accounts or API keys.
