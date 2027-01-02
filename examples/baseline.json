@@ -1,0 +1,49 @@
+{
+  "tool": "json-lens",
+  "version": "1.0.0",
+  "summary": "Parsed 8 values across 5 types; max depth 3.",
+  "metrics": {
+    "nodes": 8,
+    "maxDepth": 3,
+    "uniqueKeys": 5,
+    "findings": 1,
+    "types": {
+      "object": 2,
+      "string": 2,
+      "array": 1,
+      "number": 2,
+      "boolean": 1
+    },
+    "bytes": 91,
+    "lines": 2,
+    "checksum": "611f1c89",
+    "score": 75,
+    "grade": "B",
+    "high": 1,
+    "warn": 0,
+    "info": 0
+  },
+  "score": 75,
+  "grade": "B",
+  "counts": {
+    "high": 1,
+    "warn": 0,
+    "info": 0
+  },
+  "items": [
+    {
+      "id": "DUPLICATE_KEY",
+      "level": "high",
+      "where": "$",
+      "message": "Duplicate key 'host' in the same object"
+    }
+  ],
+  "rules": [
+    {
+      "id": "DUPLICATE_KEY",
+      "level": "high",
+      "message": "Duplicate key 'host' in the same object",
+      "fix": "Review $ and align it with the documented DUPLICATE_KEY rule."
+    }
+  ]
+}
